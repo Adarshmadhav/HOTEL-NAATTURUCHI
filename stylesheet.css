@@ -46,6 +46,13 @@
             padding: 60px;
             background-color: #fdf6ef;
             flex-wrap: wrap;
+            background-image: url(/images/backgounds/backgound.jpg);
+            background-repeat: no-repeat;
+            background-origin: border-box;
+            background-size: cover;
+            
+      
+            
         }
 
         .hero-text {
@@ -56,18 +63,18 @@
             font-family: 'Playfair Display', serif;
             font-size: 48px;
             margin-bottom: 20px;
-            color: #2c1a0f;
+            color:rgb(178, 234, 191);
         }
 
         .hero-text p {
             font-size: 18px;
             margin-bottom: 30px;
-            color: #555;
+            color: rgb(130, 252, 199);
         }
 
         .hero-text button {
-            background-color: #964B00;
-            color: white;
+            background-color: #24d45b;
+            color: rgb(28, 126, 36);
             border: none;
             padding: 15px 30px;
             font-size: 16px;
@@ -85,23 +92,33 @@
             border-radius: 10px;
             align-content:center;
         }
+        .about1{padding:80px;
+            text-align: center;
+            background-image:url(/images/backgound2.avif);
+            background-size: cover;
+            background-repeat: no-repeat;
+            color:rgb(11, 69, 29);
+        }
 
         .about {
-            padding: 60px;
+            padding:80px;
             text-align: center;
+            background-image:url(/images/backgound1.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
         }
 
         .about h2 {
             font-size: 36px;
             font-family: 'Playfair Display', serif;
-            margin-bottom: 20px;
+            margin: bottom 0;
         }
 
         .about p {
             font-size: 18px;
             max-width: 800px;
             margin: 0 auto;
-            color: #666;
+            color:black;
         }
 
         @media (max-width: 768px) {
@@ -166,7 +183,8 @@
     }
 
     .menu-card {
-      background: #fffaf0;
+      background: x
+      background-repeat: no-repeat;
       padding: 20px;
       border-radius: 10px;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
